@@ -33,9 +33,9 @@ For best results you will need:
    host=localhost
    port=8086
    protocol=http
-   org=nicolargo **or whatever org you have setup with InfluxDB and Grafana**
-   bucket=glances **or the name of the new bucket you just created**
-   token=**your token from your new bucket in InfluxDB**
+   org=PUT_YOUR_ORG_NAME_HERE
+   bucket=PUT_YOUR_BUCKET_NAME_HERE
+   token=PUT_YOUR_INFLUXDB2_TOKEN_HERE
    ```
 4. Start Glances with the export flag: `glances --export influxdb2`
 5. Open Grafana webui, and navigate to the add a new dashboard. Either copy the dashboard directly from here, or import from [grafana.com](https://grafana.com/grafana/dashboards/23211-glances-flux/).
@@ -45,9 +45,9 @@ For best results you will need:
 
 Latest release v2.0 tested with:
 
-- Glances 4.3.2
-- InfluxDB 2.7.1
-- Grafana 12.1.0
+- Glances 4.4.1
+- InfluxDB 2.8.0
+- Grafana 12.3.1
 
 ## Credits
 
