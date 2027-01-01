@@ -43,13 +43,17 @@ For best results you will need:
 
 ## Versions
 
-Latest release v2.0 tested with:
+Latest release v2.1 tested with:
 
-- Glances 4.4.1
-- InfluxDB 2.8.0
-- Grafana 12.3.1
+- Glances 5.0.1
+- InfluxDB 2.10.3
+- Grafana 13.4.1
 
 ## Credits
 
 Credit to [nicolargo](https://github.com/nicolargo/), the creator of [Glances](https://github.com/nicolargo/glances), for the original dashboard:
 [https://grafana.com/grafana/dashboards/2387-glances-for-flux/](https://grafana.com/grafana/dashboards/2387-glances-for-flux/)
+
+## Source
+
+[Github](https://github.com/PaxIgnis/glances-grafana-dashboard)
